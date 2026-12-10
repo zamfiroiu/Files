@@ -1,0 +1,50 @@
+[
+  {
+    "idTableta": 1,
+    "model": "Samsung Galaxy Tab S9",
+    "spatiuMemorie": 128,
+    "pret": 3200
+  },
+  {
+    "idTableta": 2,
+    "model": "Apple iPad Air",
+    "spatiuMemorie": 256,
+    "pret": 3800
+  },
+  {
+    "idTableta": 3,
+    "model": "Lenovo Tab P12",
+    "spatiuMemorie": 128,
+    "pret": 1800
+  },
+  {
+    "idTableta": 4,
+    "model": "Xiaomi Pad 6",
+    "spatiuMemorie": 256,
+    "pret": 2100
+  },
+  {
+    "idTableta": 5,
+    "model": "Apple iPad Pro",
+    "spatiuMemorie": 512,
+    "pret": 5500
+  },
+  {
+    "idTableta": 6,
+    "model": "Samsung Galaxy Tab A9",
+    "spatiuMemorie": 64,
+    "pret": 900
+  },
+  {
+    "idTableta": 7,
+    "model": "Huawei MatePad 11",
+    "spatiuMemorie": 128,
+    "pret": 1600
+  },
+  {
+    "idTableta": 8,
+    "model": "Lenovo Tab M10",
+    "spatiuMemorie": 64,
+    "pret": 750
+  }
+]
