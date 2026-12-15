@@ -1,0 +1,44 @@
+[
+  {
+    "producator": "Casio",
+    "pret": 250,
+    "lungimeCurea": 20.5,
+    "tipAfisaj": "Digital"
+  },
+  {
+    "producator": "Samsung",
+    "pret": 1200,
+    "lungimeCurea": 22.0,
+    "tipAfisaj": "Digital"
+  },
+  {
+    "producator": "Apple",
+    "pret": 2200,
+    "lungimeCurea": 18.5,
+    "tipAfisaj": "Digital"
+  },
+  {
+    "producator": "Rolex",
+    "pret": 15000,
+    "lungimeCurea": 21.0,
+    "tipAfisaj": "Analogic"
+  },
+  {
+    "producator": "Seiko",
+    "pret": 850,
+    "lungimeCurea": 19.5,
+    "tipAfisaj": "Analogic"
+  },
+  {
+    "producator": "Garmin",
+    "pret": 1750,
+    "lungimeCurea": 20.0,
+    "tipAfisaj": "Digital"
+  },
+  {
+    "producator": "Fossil",
+    "pret": 650,
+    "lungimeCurea": 21.5,
+    "tipAfisaj": "Analogic"
+  }
+]
