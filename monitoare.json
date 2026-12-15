@@ -1,0 +1,56 @@
+[
+  {
+    "producator": "Samsung",
+    "diagonala": 24.0,
+    "tipConector": "HDMI",
+    "pret": 650
+  },
+  {
+    "producator": "LG",
+    "diagonala": 27.0,
+    "tipConector": "DisplayPort",
+    "pret": 950
+  },
+  {
+    "producator": "Dell",
+    "diagonala": 24.5,
+    "tipConector": "HDMI",
+    "pret": 800
+  },
+  {
+    "producator": "ASUS",
+    "diagonala": 27.0,
+    "tipConector": "DisplayPort",
+    "pret": 1450
+  },
+  {
+    "producator": "Acer",
+    "diagonala": 23.8,
+    "tipConector": "HDMI",
+    "pret": 550
+  },
+  {
+    "producator": "HP",
+    "diagonala": 32.0,
+    "tipConector": "HDMI",
+    "pret": 1250
+  },
+  {
+    "producator": "Philips",
+    "diagonala": 27.0,
+    "tipConector": "USB-C",
+    "pret": 1750
+  },
+  {
+    "producator": "Lenovo",
+    "diagonala": 24.0,
+    "tipConector": "HDMI",
+    "pret": 700
+  },
+  {
+    "producator": "MSI",
+    "diagonala": 34.0,
+    "tipConector": "DisplayPort",
+    "pret": 2200
+  }
+]
