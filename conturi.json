@@ -1,0 +1,56 @@
+[
+  {
+    "cod": 1001,
+    "titular": "Andrei Popescu",
+    "sumaDisponibila": 4500.50,
+    "moneda": "RON"
+  },
+  {
+    "cod": 1002,
+    "titular": "Maria Ionescu",
+    "sumaDisponibila": 8200.00,
+    "moneda": "RON"
+  },
+  {
+    "cod": 1003,
+    "titular": "Alexandru Dumitrescu",
+    "sumaDisponibila": 1250.75,
+    "moneda": "EUR"
+  },
+  {
+    "cod": 1004,
+    "titular": "Elena Marinescu",
+    "sumaDisponibila": 15000.00,
+    "moneda": "RON"
+  },
+  {
+    "cod": 1005,
+    "titular": "Mihai Georgescu",
+    "sumaDisponibila": 3200.25,
+    "moneda": "RON"
+  },
+  {
+    "cod": 1006,
+    "titular": "Ioana Stan",
+    "sumaDisponibila": 975.50,
+    "moneda": "EUR"
+  },
+  {
+    "cod": 1007,
+    "titular": "Cristian Radu",
+    "sumaDisponibila": 6500.00,
+    "moneda": "RON"
+  },
+  {
+    "cod": 1008,
+    "titular": "Gabriela Enache",
+    "sumaDisponibila": 2100.80,
+    "moneda": "USD"
+  },
+  {
+    "cod": 1009,
+    "titular": "Daniela Matei",
+    "sumaDisponibila": 11200.00,
+    "moneda": "RON"
+  }
+]
