@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "producator": "Samsung",
+    "pret": 89,
+    "putere": 25
+  },
+  {
+    "id": 2,
+    "producator": "Apple",
+    "pret": 149,
+    "putere": 20
+  },
+  {
+    "id": 3,
+    "producator": "Xiaomi",
+    "pret": 69,
+    "putere": 33
+  },
+  {
+    "id": 4,
+    "producator": "Anker",
+    "pret": 129,
+    "putere": 45
+  },
+  {
+    "id": 5,
+    "producator": "Baseus",
+    "pret": 99,
+    "putere": 65
+  },
+  {
+    "id": 6,
+    "producator": "Huawei",
+    "pret": 79,
+    "putere": 40
+  },
+  {
+    "id": 7,
+    "producator": "Motorola",
+    "pret": 59,
+    "putere": 30
+  }
+]
